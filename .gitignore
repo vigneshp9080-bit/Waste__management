@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+venv310/
+env/
+ENV/
+
+# Dependencies
+node_modules/
+
+# Build and distribution files
+dist/
+build/
+*.egg-info/
+
+# Logs and databases
+*.log
+*.sqlite3
+instance/
+
+# Local configuration and credentials
+.env
+
+# Unwanted large executables, PDFs, and scripts
+OllamaSetup.exe
+install-ollama.ps1
+TEAM 015.pdf
+
+# Potentially extracted or duplicated folders
+TEAM-015---Waste-Management/
+
+# Media and uploaded files
+uploads/
+screenshot/
+test.jpg
+
+# IDE and OS specific
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
